@@ -1,0 +1,163 @@
+.bc{
+    background-color: #ff4545;
+    color: white;
+    
+}
+.pa{
+    padding: 10px;
+    margin-left: 70%;
+    font-size: 13px;
+}
+.ml{
+    margin-left: 60%;
+}
+.mt{
+    margin-top: 150px;
+}
+.mt150{
+    margin-top: 150px;
+}
+.bc1 {
+    background-color: rgba(177, 5, 57, 0.5);  
+    height: 100vh;
+    width: 100%;
+}
+.bi{
+    background-image: url('../static/images/bimage1.webp');
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+    
+
+}
+.fs{
+    font-size: 4.2em;
+    font-weight: 800;
+}
+.bt1{
+    background-color: #ff4545;
+    color: white;
+    border-radius: 100px;
+    border: 0;
+    padding: 10px;
+}
+.bt1:hover{
+    background-color: #ff4545;
+    color: black;
+    transition: 1s;
+}
+.fafa{
+    color: #ff6e68;
+    font-size: 70px;
+    margin-bottom: 25px;
+}
+
+.w-40{
+    width: 48%;
+}
+.w-80{
+    height: 40px;
+    width: 95%;
+}
+.bt3{
+    background-color: #ff4545;
+    color: white;
+    border: 0;
+    padding: 10px;
+
+}
+.bt3:hover{
+    background-color: #ff4545;
+    color: black;
+    transition: 1s;
+}
+
+.bt4{
+    width: 50%;
+    background-color: #ff4545;
+    color: white;
+    border: 0;
+    padding: 10px;
+
+}
+.bt4:hover{
+    background-color: #ff4545;
+    color: black;
+    transition: 1s;
+}
+
+.fafa1{
+    color: #ff6e68;
+    font-size: 25px;
+    
+}
+.txt{
+    font-size: 1.5em;
+    font-weight: 600;
+}
+
+.c1{
+    color: #e3e3e3;
+    font-weight: 800;
+
+}
+.bg{
+    background-color: #f4f0ec;
+}
+.bg11{
+    background-color: #222222;
+}
+ 
+.bt2{
+    color: white;
+}
+.bt2:hover{
+    color: #ff4545;
+}
+    .bo {
+    display: flex;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    overflow: hidden;
+    background-color: #2c2c2c; /* same background for input and container */
+  }
+
+  .bo input[type="email"] {
+    border: none;
+    padding: 10px;
+    outline: none;
+    background-color: #2c2c2c; /* same background */
+    color: white;
+    width: 200px;
+  }
+
+  .bo input::placeholder {
+    color: #888;
+  }
+
+  .bo button {
+    border: none;
+    background-color: #ff4d4d; /* red button like image */
+    color: white;
+    padding: 10px 16px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    border-radius: 4px;
+    margin: 4px;
+  }
+
+  .bo button:hover {
+    background-color: #e03e3e;
+  }
+
+  .bg2{
+    background-color: #f5f5f5;
+    
+  }
+
+  .bo1{
+    border: 1px solid black;
+    padding: auto;
+     width: 50%;
+  }
